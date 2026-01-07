@@ -7,7 +7,7 @@ class SumOfElements
         System.out.println("Enter number of elements:");
         int n=sc.nextInt();
         int nums[]=new int[n];
-        System.out.println("Enter an array:");5
+        System.out.println("Enter an array:");
         for(int i=0;i<nums.length;i++)
         {
             nums[i]=sc.nextInt();
