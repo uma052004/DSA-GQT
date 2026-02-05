@@ -10,7 +10,7 @@ public class rightangle6 {
            
             for(int j=n;j>=i;j--)
             {
-               System.out.print("# ");
+               System.out.print(j );
             }
             System.out.println();
         }

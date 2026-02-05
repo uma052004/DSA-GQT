@@ -3,7 +3,7 @@ class SumOfElements
 {
     public static void main(String args[])
     {
-        Scanner sc=new Scanner(System.in);
+        Scanner sc=new Scanner (System.in);
         System.out.println("Enter number of elements:");
         int n=sc.nextInt();
         int nums[]=new int[n];
